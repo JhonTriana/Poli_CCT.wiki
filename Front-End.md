@@ -2,5 +2,5 @@ la programación del FRONT-End se realizo por medio de Angular implementando una
 
 
 ## Programas 
-[Angular](https://angular.io/)
-[MAterial](https://material.angular.io/)
+* [Angular](https://angular.io/)
+* [MAterial](https://material.angular.io/)
