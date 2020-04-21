@@ -1,1 +1,1 @@
-HOME !
+Bienvenidos a la WIKI del proyecto POLI_CCT
